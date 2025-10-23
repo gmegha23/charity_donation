@@ -1,0 +1,182 @@
+/* ===== Global Styles ===== */
+body {
+  font-family: 'Poppins', sans-serif;
+  background: linear-gradient(135deg, #a8edea, #fed6e3);
+  margin: 0;
+  padding: 0;
+  min-height: 100vh;
+  color: #333;
+}
+
+/* ===== Container ===== */
+.container {
+  max-width: 1100px;
+  margin: 40px auto;
+  background: #ffffffcc;
+  border-radius: 15px;
+  padding: 40px;
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.15);
+  display: flex;
+  flex-direction: column;
+  gap: 25px;
+}
+
+/* ===== Header ===== */
+h1 {
+  text-align: center;
+  font-size: 2.2rem;
+  color: #2b6777;
+  text-shadow: 1px 1px 2px rgba(0,0,0,0.2);
+  margin-bottom: 10px;
+}
+
+/* ===== Section Layout ===== */
+.section {
+  display: flex;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 30px;
+}
+
+/* ===== Form Section ===== */
+form {
+  flex: 1;
+  background: #f0f8f8;
+  padding: 20px;
+  border-radius: 12px;
+  box-shadow: inset 0 0 5px rgba(0,0,0,0.1);
+}
+
+form h2 {
+  color: #2b6777;
+  margin-bottom: 15px;
+}
+
+label {
+  font-weight: 600;
+  display: block;
+  margin-bottom: 6px;
+  color: #333;
+}
+
+input, select, textarea {
+  width: 100%;
+  padding: 10px 12px;
+  border: 1px solid #ccc;
+  border-radius: 8px;
+  margin-bottom: 15px;
+  transition: all 0.3s ease;
+}
+
+input:focus, select:focus, textarea:focus {
+  border-color: #2b6777;
+  box-shadow: 0 0 5px rgba(43, 103, 119, 0.4);
+}
+
+/* ===== Buttons ===== */
+button {
+  border: none;
+  border-radius: 8px;
+  padding: 10px 16px;
+  margin-right: 8px;
+  cursor: pointer;
+  font-weight: 600;
+  transition: 0.3s ease;
+}
+
+button.add {
+  background: #2b6777;
+  color: white;
+}
+
+button.add:hover {
+  background: #16474f;
+}
+
+button.clear {
+  background: #ccc;
+}
+
+button.clear:hover {
+  background: #aaa;
+}
+
+button.edit {
+  background: #0077b6;
+  color: white;
+}
+
+button.edit:hover {
+  background: #005f86;
+}
+
+button.delete {
+  background: #d90429;
+  color: white;
+}
+
+button.delete:hover {
+  background: #a4031f;
+}
+
+/* ===== Summary Section ===== */
+.summary {
+  flex: 1;
+  background: #e3f2fd;
+  padding: 20px;
+  border-radius: 12px;
+  box-shadow: inset 0 0 5px rgba(0,0,0,0.1);
+}
+
+.summary h3 {
+  color: #2b6777;
+  margin-bottom: 10px;
+}
+
+/* ===== Table ===== */
+table {
+  width: 100%;
+  border-collapse: collapse;
+  margin-top: 15px;
+  background: #fff;
+  border-radius: 12px;
+  overflow: hidden;
+}
+
+th {
+  background-color: #2b6777;
+  color: #fff;
+  padding: 12px;
+  text-align: center;
+}
+
+td {
+  padding: 10px;
+  text-align: center;
+  border-bottom: 1px solid #ddd;
+}
+
+tr:nth-child(even) {
+  background-color: #f7f7f7;
+}
+
+tr:hover {
+  background-color: #f1f1f1;
+}
+
+/* ===== Message ===== */
+.message {
+  padding: 8px;
+  color: darkred;
+  background: #ffe6e6;
+  border-radius: 8px;
+  margin-bottom: 15px;
+}
+
+/* ===== Footer ===== */
+footer {
+  text-align: center;
+  font-size: 0.9rem;
+  color: #555;
+  margin-top: 20px;
+}
